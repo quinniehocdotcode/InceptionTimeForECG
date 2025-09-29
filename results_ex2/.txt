@@ -1,0 +1,2 @@
+dùng batch_size 512
+chán quá

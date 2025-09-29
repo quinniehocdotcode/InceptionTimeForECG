@@ -1,0 +1,2 @@
+classifier_name,dataset_name,Accuracy (%),BAC (%),QWK,Precision,F1-Score,recall,duration
+nne/inception-0-1-2-3-4-,AAGING,95.8,92.4,0.9691046389583804,92.67,92.5,92.4,0.2699999809265136

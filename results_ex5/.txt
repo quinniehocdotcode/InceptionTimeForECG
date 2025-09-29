@@ -1,0 +1,2 @@
+sử dựng dữ liệu adasyn
+epoch 500

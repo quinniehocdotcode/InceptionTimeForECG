@@ -1,0 +1,4 @@
+thử 500 epoch dùng hybrid không kết hợp loss,
+kết quả là dự đoán toàn vào lớp 1, 
+để batch size nhỏ hơn 512 cũng chưa chắc cho kết quả tốt
+dùng dữ liệu chưa adasyn
